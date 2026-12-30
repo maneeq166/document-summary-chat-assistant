@@ -1,0 +1,12 @@
+storage/vectorstores/
+database/document.db
+.env
+__pycache__/
+*.pyc
+.venv/
+storage/uploads/
+.env.*
+!.env.example
+*.db
+*.sqlite
+*.sqlite3

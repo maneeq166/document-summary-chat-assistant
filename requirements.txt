@@ -1,0 +1,14 @@
+fastapi[standard]
+python-multipart
+python-dotenv
+langchain
+langchain-community
+langchain-huggingface
+huggingface_hub
+faiss-cpu
+pymupdf
+python-docx
+pytesseract
+Pillow
+pdf2image
+httpx
